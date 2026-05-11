@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+#activate-fellow-root {
+  font-family: 'Google Sans', 'Roboto', 'RobotoDraft', 'Helvetica', 'Arial', 'sans-serif';
+}
+
+.af-loading-highlight {
+  background: linear-gradient(90deg, #ccfbf1 0%, #99f6e4 50%, #ccfbf1 100%);
+  background-size: 200% 100%;
+  animation: af-shimmer 1.5s infinite;
+  border-radius: 2px;
+}
+
+@keyframes af-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+:root {
+  --color-background: #ffffff;
+  --color-foreground: #0f172a;
+
+  --color-primary: #0C9488;
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #f1f5f9;
+  --color-secondary-foreground: #0f172a;
+
+  --color-muted: #f1f5f9;
+  --color-muted-foreground: #64748b;
+
+  --color-accent: #f1f5f9;
+  --color-accent-foreground: #0f172a;
+
+  --color-destructive: #ef4444;
+  --color-destructive-foreground: #ffffff;
+
+  --color-input: #e2e8f0;
+  --color-ring: #94a3b8;
+
+  --color-surface: #ffffff;
+  --color-surface-foreground: #0f172a;
+
+  --radius-sm: 0.125rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
